@@ -1,0 +1,112 @@
+.section {
+  width: 100%;
+  padding: 2rem 0;
+}
+
+.heading {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-charcoal);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 640px) {
+  .heading {
+    font-size: 2rem;
+  }
+}
+
+.subheading {
+  color: var(--color-gray-text);
+  text-align: center;
+  margin-bottom: 3rem;
+  max-width: 600px;
+  margin-inline: auto;
+  font-size: 1.05rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--color-card-white);
+  border: 1px solid var(--color-gray-border);
+  border-radius: var(--border-radius-lg);
+  padding: 1.75rem;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  outline: none;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card);
+  border-color: rgba(245, 158, 11, 0.5);
+}
+
+.cardActive {
+  background: var(--color-charcoal);
+  border-color: var(--color-charcoal);
+  box-shadow: 0 10px 30px -10px rgba(31, 41, 55, 0.5);
+  transform: translateY(-6px);
+}
+
+.iconWrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--border-radius-md);
+  margin-bottom: 1.25rem;
+  transition: all 0.3s ease;
+}
+
+.card .iconWrapper {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--color-amber-hover);
+}
+
+.card:hover .iconWrapper {
+  background: var(--color-amber-accent);
+  color: white;
+  box-shadow: 0 4px 12px -4px var(--color-amber-glow);
+}
+
+.cardActive .iconWrapper {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--color-amber-accent);
+}
+
+.title {
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-charcoal);
+  transition: color 0.3s ease;
+}
+
+.cardActive .title {
+  color: white;
+}
+
+.desc {
+  font-size: 0.95rem;
+  color: var(--color-gray-text);
+  line-height: 1.6;
+  transition: color 0.3s ease;
+}
+
+.cardActive .desc {
+  color: rgba(255, 255, 255, 0.7);
+}

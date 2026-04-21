@@ -1,0 +1,195 @@
+.container {
+  width: 100%;
+}
+
+.tableWrapper {
+  background: var(--color-card-white);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--color-gray-border);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.th {
+  background: var(--color-charcoal);
+  color: white;
+  padding: 16px 24px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  position: sticky;
+  top: 72px; /* App header height approximation */
+}
+
+.tr {
+  border-bottom: 1px solid var(--color-gray-border);
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.tr:hover {
+  background-color: rgba(245, 158, 11, 0.03);
+}
+
+.td {
+  padding: 16px 24px;
+  vertical-align: top;
+}
+
+.titleCell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--color-charcoal);
+  font-size: 0.95rem;
+}
+
+.chevron {
+  color: #9ca3af;
+  transition: color 0.2s;
+}
+
+.tr:hover .chevron {
+  color: var(--color-amber-accent);
+}
+
+.findingCell {
+  color: var(--color-gray-text);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badgeHigh { background-color: #fee2e2; color: #b91c1c; }
+.badgeMed { background-color: #fef3c7; color: #b45309; }
+.badgeLow { background-color: #dcfce7; color: #15803d; }
+
+.citedCasesChipHolder {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  background-color: var(--color-gray-bg);
+  color: var(--color-charcoal-light);
+  border: 1px solid var(--color-gray-border);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Expanded Detail Row */
+.detailTr {
+  background-color: #fafbfc;
+}
+
+.detailTd {
+  padding: 0;
+}
+
+.detailContainer {
+  padding: 24px;
+  border-bottom: 1px solid var(--color-gray-border);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.detailGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+@media (max-width: 768px) {
+  .detailGrid { grid-template-columns: 1fr; }
+}
+
+.detailHeading {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #9ca3af;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.detailFinding {
+  font-size: 0.95rem;
+  color: var(--color-charcoal-light);
+  line-height: 1.6;
+}
+
+.keyParas {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.paraLabel {
+  font-size: 0.8rem;
+  color: var(--color-gray-text);
+  font-weight: 600;
+}
+
+.paraChip {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: var(--color-amber-hover);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.citedList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.citedItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.citedIcon {
+  color: var(--color-amber-accent);
+  margin-top: 2px;
+}
+
+.citedTitle {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-charcoal);
+}
+
+.citedCitation {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--color-gray-text);
+  margin-top: 2px;
+}
